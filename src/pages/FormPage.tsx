@@ -169,7 +169,15 @@ export default function FormPage() {
                       directamente con uno de nuestros consultores expertos.
                     </p>
 
-                    <button className="flex w-full items-center justify-center gap-3 bg-red-600 hover:bg-red-700 text-white rounded-xl h-14 px-6 font-bold transition-all shadow-lg relative z-10">
+                    <button
+                      onClick={() =>
+                        window.open(
+                          "https://calendly.com/soulsw4/30min",
+                          "_blank",
+                        )
+                      }
+                      className="flex w-full items-center justify-center gap-3 bg-red-600 hover:bg-red-700 text-white rounded-xl h-14 px-6 font-bold transition-all shadow-lg relative z-10"
+                    >
                       <span className="material-symbols-outlined">
                         calendar_today
                       </span>
