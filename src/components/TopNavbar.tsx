@@ -1,7 +1,6 @@
-import { useNavigate } from "react-router-dom";
+
 
 export default function TopNavbar() {
-  const navigate = useNavigate();
 
   return (
     <nav className="sticky top-0 z-50 w-full border-b border-solid border-slate-200 dark:border-slate-800 bg-background-dark backdrop-blur-md">
