@@ -4,282 +4,351 @@ export default function HomePage() {
   const navigate = useNavigate();
 
   return (
-    <div className="font-display bg-background-light dark:bg-background-dark text-[#1e293b] dark:text-slate-200 transition-colors duration-300">
-      <div className="relative flex min-h-screen flex-col overflow-x-hidden">
+    <div className="bg-background-dark text-slate-900 text-slate-100 antialiased">
 
-        <main className="flex-grow">
-          <section className="mx-auto max-w-[1280px] px-6 lg:px-20 py-20 @container">
-            <div className="flex flex-col gap-12 @[864px]:flex-row items-center">
-              <div className="flex flex-col gap-8 flex-1 text-left">
-                <h1 className="text-5xl font-black leading-[1.1] tracking-tight text-primary dark:text-white @[480px]:text-6xl">
-                  Conectamos y{" "}
-                  <span className="text-accent-cyan">potenciamos</span> tu
-                  negocio
-                </h1>
-                <p className="text-xl text-slate-600 dark:text-slate-400 max-w-[540px] leading-relaxed">
-                  Soluciones a medida de CRM, ERP y NetSuite diseñadas para
-                  escalar tu PYME en Latinoamérica con tecnología de vanguardia
-                  e integración total.
-                </p>
-                <div className="flex flex-wrap gap-4">
-                  <button onClick={() => navigate("/contacto")} className="bg-cta-coral hover:bg-[#d94343] text-white px-8 py-4 rounded-xl text-base font-bold shadow-xl shadow-cta-coral/20 transition-all">
-                    Hablemos de tu proyecto
-                  </button>
-                  <button className="border-2 border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-primary dark:text-white px-8 py-4 rounded-xl text-base font-bold transition-all">
-                    Ver casos de éxito
-                  </button>
-                </div>
+      <section className="max-w-[1280px] mx-auto px-4 lg:px-10 py-8 lg:py-12">
+        <div className="relative overflow-hidden rounded-[2rem] bg-slate-900 border border-slate-800">
+          <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-primary via-transparent to-transparent"></div>
+          <div
+            className="flex min-h-[620px] flex-col gap-8 bg-cover bg-center bg-no-repeat items-start justify-center px-8 lg:px-20 py-12 relative z-10"
+            style={{
+              backgroundImage:
+                'linear-gradient(to right, rgba(11, 17, 32, 0.95) 0%, rgba(11, 17, 32, 0.6) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuB1jlNax8tqLWoTgJQPn35yNW5rEnurBQvQubwxe2jyEN04r9FGjweOUyWX2vq6BVW0CyoPtgWksPHfRNDsOmnUdROytG90RYfcPAqCAPCOez5m8Jd3NED6Wc97vO7IBAQFYjOKbo1LmrEq9wZF33arwpusePiaRF1axoYAHrV-ZvrttbUYaqPwWfgjEpjwcQ85YF5Oxn-X0LadZgMWoH39fZh1dMLypxsr_69lCjtrgzx5PkF5hHj04q9I6oY54-ZVtPBPFq-nzd6d")'
+            }}
+          >
+            <div className="max-w-[760px] flex flex-col gap-5">
+              <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest mb-2">
+                Autoridad en Infraestructura Profesional
               </div>
-              <div
-                className="w-full flex-1 aspect-square bg-center bg-no-repeat bg-cover rounded-[2.5rem] shadow-2xl ring-1 ring-slate-200 dark:ring-slate-800"
-                data-alt="Ilustración 3D de red empresarial conectada"
-                style={{
-                  backgroundImage:
-                    'url("https://lh3.googleusercontent.com/aida-public/AB6AXuDdO6Bc-yRXw2uo7GrhP3f_UJjqZ89ulNmMPcAYNcQ3PHnoKDWkIZ10fX1Ir12erpfQcJP5Qi8K4_i45O4LpRpuXfEQwaeLiXMmmK2eyTE_2flMY-F06VENSg_A2fchr-mMgxtvUwgkC2jchc_DF_rPHVh5jBSiL3hj3X9Q-H6v20uVURBL7eI1KUw-xzCMc1TdA2FB9JuYK3He0tYs07FBZ-njAPtYQx46AiTo_r8Wd832nmX3zRMIJwcQuBRsF97H1AbyukkN-U4")',
-                }}
-              ></div>
-            </div>
-          </section>
-          <section className="bg-white dark:bg-slate-900 py-12 border-y border-slate-100 dark:border-slate-800">
-            <div className="mx-auto max-w-[1280px] px-6 lg:px-20">
-              <p className="text-center text-xs font-black uppercase tracking-[0.2em] text-slate-400 mb-10">
-                Nuestras Alianzas &amp; Tecnologías
+              <h1 className="text-white text-5xl lg:text-7xl font-extrabold leading-[1.1] tracking-tight">
+                <span className="text-primary">Soluciones de TI</span> de Próxima
+                Generación para Empresas Globales
+              </h1>
+              <p className="text-slate-300 text-lg lg:text-xl font-medium leading-relaxed max-w-2xl">
+                Bases tecnológicas escalables, seguras y preparadas para el
+                futuro diseñadas para la transformación digital. Empoderamos a
+                las organizaciones para liderar con confianza.
               </p>
-              <div className="flex flex-wrap justify-center items-center gap-12 opacity-60 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-700">
-                <div className="flex items-center gap-2 font-bold text-xl text-primary dark:text-white">
-                  <span className="material-symbols-outlined text-accent-cyan">
-                    cloud
-                  </span>{" "}
-                  NetSuite
-                </div>
-                <div className="flex items-center gap-2 font-bold text-xl text-primary dark:text-white">
-                  <span className="material-symbols-outlined text-accent-cyan">
-                    account_balance
-                  </span>{" "}
-                  SAT API
-                </div>
-                <div className="flex items-center gap-2 font-bold text-xl text-primary dark:text-white">
-                  <span className="material-symbols-outlined text-accent-cyan">
-                    api
-                  </span>{" "}
-                  Custom APIs
-                </div>
-                <div className="flex items-center gap-2 font-bold text-xl text-primary dark:text-white">
-                  <span className="material-symbols-outlined text-accent-cyan">
-                    database
-                  </span>{" "}
-                  ERP Connect
-                </div>
-                <div className="flex items-center gap-2 font-bold text-xl text-primary dark:text-white">
-                  <span className="material-symbols-outlined text-accent-cyan">
-                    security
-                  </span>{" "}
-                  Auth0
-                </div>
-              </div>
             </div>
-          </section>
-          <section className="mx-auto max-w-[1280px] px-6 lg:px-20 py-24">
-            <div className="mb-16 text-center md:text-left">
-              <h2 className="text-4xl font-black tracking-tight text-primary dark:text-white">
-                Servicios Especializados
-              </h2>
-              <div className="h-1.5 w-24 bg-gradient-to-r from-accent-cyan to-primary mt-6 rounded-full mx-auto md:mx-0"></div>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-              <div className="bg-white dark:bg-slate-800 p-10 rounded-3xl border border-slate-100 dark:border-slate-700 hover:shadow-2xl hover:-translate-y-2 transition-all group">
-                <div className="w-14 h-14 bg-accent-cyan/10 rounded-2xl flex items-center justify-center text-accent-cyan mb-8 group-hover:bg-accent-cyan group-hover:text-white transition-colors">
-                  <span className="material-symbols-outlined text-3xl">
-                    groups
-                  </span>
-                </div>
-                <h3 className="text-xl font-bold mb-4 text-primary dark:text-white">
-                  CRM Estratégico
-                </h3>
-                <p className="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-8">
-                  Gestión de relaciones comerciales diseñada para optimizar cada
-                  etapa del embudo de ventas.
-                </p>
-                <a
-                  className="text-accent-cyan text-sm font-bold flex items-center gap-1 group/link"
-                  href="#"
-                >
-                  Saber más{" "}
-                  <span className="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform">
-                    arrow_forward
-                  </span>
-                </a>
-              </div>
-              <div className="bg-white dark:bg-slate-800 p-10 rounded-3xl border border-slate-100 dark:border-slate-700 hover:shadow-2xl hover:-translate-y-2 transition-all group">
-                <div className="w-14 h-14 bg-accent-cyan/10 rounded-2xl flex items-center justify-center text-accent-cyan mb-8 group-hover:bg-accent-cyan group-hover:text-white transition-colors">
-                  <span className="material-symbols-outlined text-3xl">
-                    corporate_fare
-                  </span>
-                </div>
-                <h3 className="text-xl font-bold mb-4 text-primary dark:text-white">
-                  Oracle NetSuite
-                </h3>
-                <p className="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-8">
-                  Implementación y personalización de NetSuite para un control
-                  total de tu operación.
-                </p>
-                <a
-                  className="text-accent-cyan text-sm font-bold flex items-center gap-1 group/link"
-                  href="#"
-                >
-                  Saber más{" "}
-                  <span className="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform">
-                    arrow_forward
-                  </span>
-                </a>
-              </div>
-              <div className="bg-white dark:bg-slate-800 p-10 rounded-3xl border border-slate-100 dark:border-slate-700 hover:shadow-2xl hover:-translate-y-2 transition-all group">
-                <div className="w-14 h-14 bg-accent-cyan/10 rounded-2xl flex items-center justify-center text-accent-cyan mb-8 group-hover:bg-accent-cyan group-hover:text-white transition-colors">
-                  <span className="material-symbols-outlined text-3xl">
-                    point_of_sale
-                  </span>
-                </div>
-                <h3 className="text-xl font-bold mb-4 text-primary dark:text-white">
-                  Sistemas POS
-                </h3>
-                <p className="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-8">
-                  Soluciones de punto de venta integradas con inventario y
-                  facturación electrónica en tiempo real.
-                </p>
-                <a
-                  className="text-accent-cyan text-sm font-bold flex items-center gap-1 group/link"
-                  href="#"
-                >
-                  Saber más{" "}
-                  <span className="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform">
-                    arrow_forward
-                  </span>
-                </a>
-              </div>
-              <div className="bg-white dark:bg-slate-800 p-10 rounded-3xl border border-slate-100 dark:border-slate-700 hover:shadow-2xl hover:-translate-y-2 transition-all group">
-                <div className="w-14 h-14 bg-accent-cyan/10 rounded-2xl flex items-center justify-center text-accent-cyan mb-8 group-hover:bg-accent-cyan group-hover:text-white transition-colors">
-                  <span className="material-symbols-outlined text-3xl">
-                    web
-                  </span>
-                </div>
-                <h3 className="text-xl font-bold mb-4 text-primary dark:text-white">
-                  Desarrollo Web
-                </h3>
-                <p className="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-8">
-                  Plataformas escalables con las últimas tecnologías para tu
-                  negocio digital.
-                </p>
-                <a
-                  className="text-accent-cyan text-sm font-bold flex items-center gap-1 group/link"
-                  href="#"
-                >
-                  Saber más{" "}
-                  <span className="material-symbols-outlined text-sm group-hover/link:translate-x-1 transition-transform">
-                    arrow_forward
-                  </span>
-                </a>
-              </div>
-            </div>
-          </section>
-          <section className="bg-slate-50 dark:bg-slate-900/50 py-28">
-            <div className="mx-auto max-w-[1280px] px-6 lg:px-20 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
-              <div className="order-2 lg:order-1 relative">
-                <div className="absolute -top-10 -left-10 w-40 h-40 bg-accent-cyan/10 rounded-full blur-3xl"></div>
-                <div
-                  className="w-full aspect-square bg-center bg-no-repeat bg-cover rounded-[3rem] overflow-hidden shadow-2xl relative z-10 border-8 border-white dark:border-slate-800"
-                  data-alt="Panel de control analítico moderno"
-                  style={{
-                    backgroundImage:
-                      'url("https://lh3.googleusercontent.com/aida-public/AB6AXuDPdfKhbIXf1dmintj0kHHFMqEkWUmDYBj3dwi-0R4ChfqE8bOQ-3efAksMWisVkB2OZfjVnbvG39jS133mhn_9aMg2X4ic0F4ftmAgMF5DVsXsaQeTMMwUyOIm8zpKfGPTF_iIMJE0xibfXhFAAqD7W0aVNCWq40kHhWQ9_IbdPrzFisLztbnhPwwdETY8JrcTlBwTJYqyKTTTAFV1sMr1FhQcpLi0PLKcmgPXDENsEbWJBSSxJf8HuW09ou9fx3hHuShxRjjD91A")',
-                  }}
-                ></div>
-                <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-cta-coral/10 rounded-full blur-2xl"></div>
-              </div>
-              <div className="order-1 lg:order-2">
-                <span className="text-cta-coral font-black uppercase tracking-widest text-sm">
-                  ¿Por qué elegirnos?
+            <div className="flex flex-wrap gap-5 mt-4">
+              <button className="bg-cyan-gradient hover:opacity-90 text-white text-base font-bold h-16 px-10 rounded-xl shadow-xl shadow-primary/20 transition-all flex items-center gap-3 group">
+                Hablar con un Experto
+                <span className="material-symbols-outlined transition-transform group-hover:translate-x-1">
+                  arrow_forward
                 </span>
-                <h2 className="text-4xl font-black mt-6 mb-10 leading-[1.2] text-primary dark:text-white">
-                  Digitalización sin fricciones para el mercado Latinoamericano
-                </h2>
-                <ul className="space-y-8">
-                  <li className="flex gap-5">
-                    <div className="shrink-0 w-10 h-10 rounded-full bg-accent-cyan/10 flex items-center justify-center text-accent-cyan">
-                      <span className="material-symbols-outlined text-xl font-bold">
-                        check
-                      </span>
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-lg text-primary dark:text-white">
-                        Localización Fiscal Total
-                      </h4>
-                      <p className="text-slate-600 dark:text-slate-400 mt-2">
-                        Nuestras soluciones cumplen con todas las normativas del
-                        SAT y entidades tributarias locales.
-                      </p>
-                    </div>
-                  </li>
-                  <li className="flex gap-5">
-                    <div className="shrink-0 w-10 h-10 rounded-full bg-accent-cyan/10 flex items-center justify-center text-accent-cyan">
-                      <span className="material-symbols-outlined text-xl font-bold">
-                        check
-                      </span>
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-lg text-primary dark:text-white">
-                        Soporte 24/7 en tu idioma
-                      </h4>
-                      <p className="text-slate-600 dark:text-slate-400 mt-2">
-                        Equipo técnico disponible siempre para garantizar la
-                        continuidad operativa de tu empresa.
-                      </p>
-                    </div>
-                  </li>
-                  <li className="flex gap-5">
-                    <div className="shrink-0 w-10 h-10 rounded-full bg-accent-cyan/10 flex items-center justify-center text-accent-cyan">
-                      <span className="material-symbols-outlined text-xl font-bold">
-                        check
-                      </span>
-                    </div>
-                    <div>
-                      <h4 className="font-bold text-lg text-primary dark:text-white">
-                        Escalabilidad Garantizada
-                      </h4>
-                      <p className="text-slate-600 dark:text-slate-400 mt-2">
-                        Software que crece contigo, desde una pequeña oficina
-                        hasta operaciones multinacionales.
-                      </p>
-                    </div>
-                  </li>
-                </ul>
-              </div>
+              </button>
+              <button className="bg-white/5 hover:bg-white/10 border border-white/10 text-white text-base font-bold h-16 px-10 rounded-xl backdrop-blur-sm transition-all">
+                Ver Casos de Éxito
+              </button>
             </div>
-          </section>
-          <section className="mx-auto max-w-[1280px] px-6 lg:px-20 py-24">
-            <div className="bg-primary rounded-[3rem] p-12 lg:p-20 text-white text-center flex flex-col items-center gap-10 shadow-3xl shadow-primary/40 relative overflow-hidden">
-              <div className="absolute top-0 right-0 w-96 h-96 bg-accent-cyan/20 rounded-full -mr-32 -mt-32 blur-[80px]"></div>
-              <div className="absolute bottom-0 left-0 w-96 h-96 bg-cta-coral/20 rounded-full -ml-32 -mb-32 blur-[80px]"></div>
-              <h2 className="text-4xl lg:text-6xl font-black relative z-10 leading-tight">
-                ¿Listo para transformar tu empresa?
+          </div>
+        </div>
+      </section>
+      <section className="max-w-[1280px] mx-auto px-4 lg:px-10 py-24">
+        <div className="flex flex-col gap-16">
+          <div className="flex flex-col gap-5 text-center items-center">
+            <h2 className="text-4xl lg:text-5xl font-extrabold tracking-tight">
+              Soluciones Principales
+            </h2>
+            <div className="w-20 h-1.5 bg-cyan-gradient rounded-full"></div>
+            <p className="text-slate-500 dark:text-slate-400 text-lg font-medium max-w-[720px] mt-2">
+              Un ecosistema integral de servicios de infraestructura adaptado
+              para el máximo rendimiento y resiliencia empresarial.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className="group flex flex-col gap-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-900/40 p-8 transition-all hover:border-primary/40 hover:-translate-y-1 hover:shadow-2xl hover:shadow-primary/5">
+              <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-cyan-gradient group-hover:text-white transition-all duration-300">
+                <span className="material-symbols-outlined text-3xl">dns</span>
+              </div>
+              <div className="flex flex-col gap-3">
+                <h3 className="text-xl font-bold">Infraestructura Tecnológica</h3>
+                <p className="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                  Optimización de centros de datos, arquitecturas
+                  hiperconvergentes y gestión de servidores listos para la nube.
+                </p>
+              </div>
+              <a
+                className="text-primary font-bold text-xs flex items-center gap-2 mt-auto group-hover:gap-3 transition-all"
+                href="#"
+              >
+                MÁS INFORMACIÓN{" "}
+                <span className="material-symbols-outlined text-sm">
+                  arrow_forward
+                </span>
+              </a>
+            </div>
+            <div className="group flex flex-col gap-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-900/40 p-8 transition-all hover:border-primary/40 hover:-translate-y-1 hover:shadow-2xl hover:shadow-primary/5">
+              <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-cyan-gradient group-hover:text-white transition-all duration-300">
+                <span className="material-symbols-outlined text-3xl">router</span>
+              </div>
+              <div className="flex flex-col gap-3">
+                <h3 className="text-xl font-bold">Redes Inteligentes</h3>
+                <p className="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                  Orquestación SD-WAN impulsada por IA y soluciones de
+                  conectividad Wi-Fi 6E de grado empresarial.
+                </p>
+              </div>
+              <a
+                className="text-primary font-bold text-xs flex items-center gap-2 mt-auto group-hover:gap-3 transition-all"
+                href="#"
+              >
+                MÁS INFORMACIÓN{" "}
+                <span className="material-symbols-outlined text-sm">
+                  arrow_forward
+                </span>
+              </a>
+            </div>
+            <div className="group flex flex-col gap-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-900/40 p-8 transition-all hover:border-primary/40 hover:-translate-y-1 hover:shadow-2xl hover:shadow-primary/5">
+              <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-cyan-gradient group-hover:text-white transition-all duration-300">
+                <span className="material-symbols-outlined text-3xl">lock</span>
+              </div>
+              <div className="flex flex-col gap-3">
+                <h3 className="text-xl font-bold">Ciberseguridad</h3>
+                <p className="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                  Marco de confianza cero, mitigación integral de amenazas y
+                  suites de protección de puntos finales.
+                </p>
+              </div>
+              <a
+                className="text-primary font-bold text-xs flex items-center gap-2 mt-auto group-hover:gap-3 transition-all"
+                href="#"
+              >
+                MÁS INFORMACIÓN{" "}
+                <span className="material-symbols-outlined text-sm">
+                  arrow_forward
+                </span>
+              </a>
+            </div>
+            <div className="group flex flex-col gap-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-900/40 p-8 transition-all hover:border-primary/40 hover:-translate-y-1 hover:shadow-2xl hover:shadow-primary/5">
+              <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-cyan-gradient group-hover:text-white transition-all duration-300">
+                <span className="material-symbols-outlined text-3xl">videocam</span>
+              </div>
+              <div className="flex flex-col gap-3">
+                <h3 className="text-xl font-bold">Seguridad Física</h3>
+                <p className="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                  Controles de acceso biométricos, sistemas de videovigilancia
+                  IP y monitoreo integrado de instalaciones.
+                </p>
+              </div>
+              <a
+                className="text-primary font-bold text-xs flex items-center gap-2 mt-auto group-hover:gap-3 transition-all"
+                href="#"
+              >
+                MÁS INFORMACIÓN{" "}
+                <span className="material-symbols-outlined text-sm">
+                  arrow_forward
+                </span>
+              </a>
+            </div>
+            <div className="group flex flex-col gap-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-900/40 p-8 transition-all hover:border-primary/40 hover:-translate-y-1 hover:shadow-2xl hover:shadow-primary/5">
+              <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-cyan-gradient group-hover:text-white transition-all duration-300">
+                <span className="material-symbols-outlined text-3xl">bolt</span>
+              </div>
+              <div className="flex flex-col gap-3">
+                <h3 className="text-xl font-bold">Electromecánica</h3>
+                <p className="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                  Gestión de energía crítica, enfriamiento de precisión e
+                  infraestructura UPS para alta disponibilidad.
+                </p>
+              </div>
+              <a
+                className="text-primary font-bold text-xs flex items-center gap-2 mt-auto group-hover:gap-3 transition-all"
+                href="#"
+              >
+                MÁS INFORMACIÓN{" "}
+                <span className="material-symbols-outlined text-sm">
+                  arrow_forward
+                </span>
+              </a>
+            </div>
+            <div className="group flex flex-col gap-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-900/40 p-8 transition-all hover:border-primary/40 hover:-translate-y-1 hover:shadow-2xl hover:shadow-primary/5">
+              <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-cyan-gradient group-hover:text-white transition-all duration-300">
+                <span className="material-symbols-outlined text-3xl">
+                  apartment
+                </span>
+              </div>
+              <div className="flex flex-col gap-3">
+                <h3 className="text-xl font-bold">Espacios Inteligentes</h3>
+                <p className="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                  Automatización del espacio de trabajo con IoT y gestión de
+                  edificios inteligentes con eficiencia energética.
+                </p>
+              </div>
+              <a
+                className="text-primary font-bold text-xs flex items-center gap-2 mt-auto group-hover:gap-3 transition-all"
+                href="#"
+              >
+                MÁS INFORMACIÓN{" "}
+                <span className="material-symbols-outlined text-sm">
+                  arrow_forward
+                </span>
+              </a>
+            </div>
+            <div className="group flex flex-col gap-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-900/40 p-8 transition-all hover:border-primary/40 hover:-translate-y-1 hover:shadow-2xl hover:shadow-primary/5">
+              <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-cyan-gradient group-hover:text-white transition-all duration-300">
+                <span className="material-symbols-outlined text-3xl">
+                  support_agent
+                </span>
+              </div>
+              <div className="flex flex-col gap-3">
+                <h3 className="text-xl font-bold">Servicios Profesionales</h3>
+                <p className="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                  Consultoría estratégica, gestión técnica de proyectos y
+                  soporte especializado para empresas.
+                </p>
+              </div>
+              <a
+                className="text-primary font-bold text-xs flex items-center gap-2 mt-auto group-hover:gap-3 transition-all"
+                href="#"
+              >
+                MÁS INFORMACIÓN{" "}
+                <span className="material-symbols-outlined text-sm">
+                  arrow_forward
+                </span>
+              </a>
+            </div>
+            <div className="group flex flex-col gap-6 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-900/40 p-8 transition-all hover:border-primary/40 hover:-translate-y-1 hover:shadow-2xl hover:shadow-primary/5">
+              <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-cyan-gradient group-hover:text-white transition-all duration-300">
+                <span className="material-symbols-outlined text-3xl">
+                  inventory_2
+                </span>
+              </div>
+              <div className="flex flex-col gap-3">
+                <h3 className="text-xl font-bold">Venta de Equipos</h3>
+                <p className="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                  Adquisición de hardware premium con soporte de ciclo de vida
+                  completo de fabricantes líderes.
+                </p>
+              </div>
+              <a
+                className="text-primary font-bold text-xs flex items-center gap-2 mt-auto group-hover:gap-3 transition-all"
+                href="#"
+              >
+                MÁS INFORMACIÓN{" "}
+                <span className="material-symbols-outlined text-sm">
+                  arrow_forward
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section className="bg-slate-900/60 border-y border-slate-200 dark:border-slate-800">
+        <div className="max-w-[1280px] mx-auto px-4 lg:px-10 py-24">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+            <div>
+              <h2 className="text-4xl lg:text-5xl font-extrabold mb-8 leading-tight">
+                Autoridad Técnica Probada
               </h2>
-              <p className="text-xl text-slate-300 max-w-2xl relative z-10 font-medium">
-                Agenda una consultoría gratuita hoy mismo y descubre cómo
-                nuestras soluciones pueden automatizar tus procesos y aumentar
-                tu rentabilidad.
+              <p className="text-slate-600 dark:text-slate-400 text-lg mb-10 leading-relaxed font-medium">
+                Arquitectamos el cimiento digital de corporaciones líderes en la
+                industria. Nuestros expertos certificados aseguran que sus
+                operaciones permanezcan seguras, conformes y con el más alto
+                rendimiento.
               </p>
-              <div className="flex flex-col sm:flex-row gap-6 relative z-10 w-full sm:w-auto">
-                <button onClick={() => navigate("/contacto")} className="bg-cta-coral hover:bg-[#d94343] text-white px-12 py-5 rounded-2xl font-black text-lg shadow-2xl shadow-cta-coral/40 transition-all hover:scale-105">
-                  Agendar consultoría
-                </button>
-                <button className="bg-white/5 hover:bg-white/10 border-2 border-white/20 backdrop-blur-md px-12 py-5 rounded-2xl font-black text-lg transition-all">
-                  Ver demostración
-                </button>
+              <div className="flex flex-col gap-8">
+                <div className="flex items-start gap-5">
+                  <div className="w-12 h-12 rounded-full bg-secondary/10 dark:bg-primary/10 flex items-center justify-center shrink-0">
+                    <span className="material-symbols-outlined text-secondary dark:text-primary">
+                      verified
+                    </span>
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-xl mb-1">
+                      Proveedor de Servicios Gestionados
+                    </h4>
+                    <p className="text-slate-500 font-medium">
+                      Estatus Tier-1 con pioneros tecnológicos globales.
+                    </p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-5">
+                  <div className="w-12 h-12 rounded-full bg-secondary/10 dark:bg-primary/10 flex items-center justify-center shrink-0">
+                    <span className="material-symbols-outlined text-secondary dark:text-primary">
+                      security
+                    </span>
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-xl mb-1">Cumplimiento Global</h4>
+                    <p className="text-slate-500 font-medium">
+                      Protocolos de seguridad conformes con SOC2 Tipo II y GDPR.
+                    </p>
+                  </div>
+                </div>
               </div>
             </div>
-          </section>
-        </main>
+            <div className="grid grid-cols-2 gap-6">
+              <div className="flex flex-col gap-3 rounded-2xl p-10 bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-primary/50 transition-all shadow-sm">
+                <p className="text-slate-400 text-xs font-bold uppercase tracking-[0.15em]">
+                  APs Gestionados
+                </p>
+                <p className="text-secondary dark:text-primary text-5xl font-extrabold">
+                  20k+
+                </p>
+              </div>
+              <div className="flex flex-col gap-3 rounded-2xl p-10 bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-primary/50 transition-all shadow-sm">
+                <p className="text-slate-400 text-xs font-bold uppercase tracking-[0.15em]">
+                  Ingenieros
+                </p>
+                <p className="text-secondary dark:text-primary text-5xl font-extrabold">
+                  150+
+                </p>
+              </div>
+              <div className="flex flex-col gap-3 rounded-2xl p-10 bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-primary/50 transition-all shadow-sm">
+                <p className="text-slate-400 text-xs font-bold uppercase tracking-[0.15em]">
+                  Disponibilidad
+                </p>
+                <p className="text-secondary dark:text-primary text-5xl font-extrabold">
+                  99.9%
+                </p>
+              </div>
+              <div className="flex flex-col gap-3 rounded-2xl p-10 bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-primary/50 transition-all shadow-sm">
+                <p className="text-slate-400 text-xs font-bold uppercase tracking-[0.15em]">
+                  Retención
+                </p>
+                <p className="text-secondary dark:text-primary text-5xl font-extrabold">
+                  99%
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section className="max-w-[1280px] mx-auto px-4 lg:px-10 py-24">
+        <div className="flex flex-col gap-12">
+          <div className="flex items-center gap-8">
+            <div className="h-px flex-1 bg-slate-200 dark:bg-slate-800"></div>
+            <h2 className="text-slate-400 font-bold text-xs uppercase tracking-[0.3em] whitespace-nowrap">
+              Alianzas Estratégicas del Sector
+            </h2>
+            <div className="h-px flex-1 bg-slate-200 dark:bg-slate-800"></div>
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-16 opacity-50 grayscale hover:opacity-100 hover:grayscale-0 transition-all duration-700 items-center justify-items-center">
+            <img
+              alt="Logo de Socio"
+              className="h-10 object-contain"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHgmYk309mfNuFXQBu_FyRlnVIUpb6w5Tvb3kL93uTvwhLFKgjl5g2b915CkODAoBhYpiKeyL3pX5NSbglJG4_rWYnLJ_SdFELHBR3k2Grhn8I1cz7xTZb05WBT6bbObSPQIoaE9TGHSJM3p2h8-yfo1iYi4p7H180n7MQQIxi4URTqPQajX1A-e9jVXzxw7licKF5NN9vTFiyF_I0HoWWdXrLXqydDo9X8hFLwBph4_sBSifnZ73yX8YrOVp-PFeX_94QYE6vLxRf"
+            />
+            <img
+              alt="Logo de Socio"
+              className="h-10 object-contain"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnsXqRih8E6UgOEQ8-ib1zv5UpJrzIhCUYE9V3dbLR_ID3Tt5Xeno9DQS41FkiBu6u5fnqDOVhef-SYQnp5HDbhRodCO0ff5C5N3SqXzj6le7KpCxEQ0oxLnhdpxqNMxTXzrzLssoN8i6e94Neqa-4aKiBgoJIgjzGU38WWN0i0pBU-7t1uCXbXuS1bDbT7-xRlDtP4667pSdQWgryH7MbEhYHeflFeiJiATm6ribMlK4yqjMVOtLhJLF80wIcZaVFHo3Ec0GpUO6V"
+            />
+            <img
+              alt="Logo de Socio"
+              className="h-8 object-contain"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDr4UqPcOjbfGeRfawZGssoNWxWrSUk0H-oQBeXj3IgaEqtrtx_nYI4inHbun6mOWqgiHORiYP7dtdVVoRyeIZLEvED0oVvV24io5QSOzy18ooF7m2W7Bnqt1f0tCkZFR-tmG0lHAtiO9ZKk15t31DeNBz8hNcUxBdQ_HkKT_h0HosqwENTn_vtW-BShUT2UShXdNUlsgs8PQsPnpKCCwII9m3QjdJvITH3dV4TrvbjnuJ9Vst2AKJoCN2wydiNiuehQoAe9FfxOPTm"
+            />
+            <img
+              alt="Logo de Socio"
+              className="h-8 object-contain"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk4CFeRCwG6dCqChH5E6EIx1QxKZFxrsJ_zoFPIvranC4n3wqUCwsupa3WiQ59l0sue6xC7qJgHpEZzgSy5EbQU2bYsT3kKFZqA_KknCK8Km8cKEGNVAnsnwrFcrLE1AeXWiCOZt_G4GqOERSM7cylTthk4ozuetucRCA8rZtlPMLKraMbmKM4jmEDTxJFxkwMPqko1kLpDEf_TOF5y9vgQdekwg3fTPp7S9aR7ZlbZrKQCjcVGVIkGS9WqWq5ElzwaiTF2b-8wefj"
+            />
+          </div>
+        </div>
+      </section>
 
-      </div>
     </div>
   );
 }

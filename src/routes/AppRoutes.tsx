@@ -8,16 +8,22 @@ import AboutPage from "../pages/AboutPage";
 import BlogPage from "../pages/BlogPage";
 import ProcesoPage from "../pages/ProcesoPage";
 import SolutionsPage from "../pages/SolutionsPage";
+import CasosPage from "../pages/CasosPage";
+import ConsultoriaPage from "../pages/ConsultoriaPage";
 
 const AppRoutes = () => {
   return (
     <Routes>
       <Route path="/" element={<CustomerLayout />} >
         <Route index element={<HomePage />} />
-        <Route path="servicios" element={<ServicesPage />} />   
         <Route path="soluciones" element={<SolutionsPage />} />
-        <Route path="contacto" element={<FormPage />} />
+        <Route path="servicios-gestionados" element={<ServicesPage />} />
+        <Route path="casos" element={<CasosPage />} />
         <Route path="nosotros" element={<AboutPage />} />  
+        <Route path="consultoria" element={<ConsultoriaPage />} />
+
+          
+        <Route path="contacto" element={<FormPage />} />
         <Route path="blog" element={<BlogPage />} />  
         <Route path="proceso" element={<ProcesoPage />} />
       </Route>
@@ -28,4 +34,4 @@ const AppRoutes = () => {
   );
 };
 
-export default AppRoutes;
+export default AppRoutes; 

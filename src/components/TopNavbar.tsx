@@ -1,94 +1,93 @@
-import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
 export default function TopNavbar() {
   const navigate = useNavigate();
-  const [open, setOpen] = useState(false);
-
-  const go = (path: string) => {
-    navigate(path);
-    setOpen(false);
-  };
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md">
-      <div className="mx-auto max-w-[1280px] px-4 sm:px-6 lg:px-20 py-4 flex items-center justify-between">
-        
-        {/* Logo */}
-        <div
-          className="flex items-center gap-3 cursor-pointer"
-          onClick={() => go("/")}
-        >
-          <svg className="size-9 sm:size-10" fill="none" viewBox="0 0 100 100">
-            <circle cx="50" cy="50" r="45" stroke="currentColor" strokeWidth="0.5" />
-            <path d="M50 15 L85 50 L50 85 L15 50 Z" stroke="var(--deep-blue)" strokeLinejoin="round" strokeWidth="6" />
-            <rect fill="var(--cta-coral)" height="24" width="24" x="38" y="38" transform="rotate(45 50 50)" />
-            <circle cx="50" cy="15" r="7" fill="var(--accent-cyan)" />
-            <circle cx="85" cy="50" r="7" fill="var(--primary)" />
-            <circle cx="50" cy="85" r="7" fill="var(--primary)" />
-            <circle cx="15" cy="50" r="7" fill="var(--accent-cyan)" />
-          </svg>
-
-          <h2 className="text-lg sm:text-xl font-extrabold tracking-tight text-primary dark:text-white">
-            Nexo <span className="text-accent-cyan">Soluciones</span>
-          </h2>
-        </div>
-
-        {/* Desktop */}
-        <nav className="hidden md:flex items-center gap-8">
-          {["servicios","soluciones","proceso","nosotros","blog"].map(item => (
-            <button
-              key={item}
-              onClick={() => go("/" + item)}
-              className="text-sm font-semibold hover:text-accent-cyan transition-colors"
+    <nav className="sticky top-0 z-50 w-full border-b border-solid border-slate-200 dark:border-slate-800 bg-background-dark backdrop-blur-md">
+      <div className="max-w-[1280px] mx-auto px-4 lg:px-10 py-4 flex items-center justify-between">
+        <div className="flex items-center gap-2">
+          <div className="relative w-10 h-10 flex items-center justify-center">
+            <svg
+              className="w-full h-full"
+              viewBox="0 0 100 50"
+              xmlns="http://www.w3.org/2000/svg"
             >
-              {item.charAt(0).toUpperCase() + item.slice(1)}
-            </button>
-          ))}
-
-          <button
-            onClick={() => go("/contacto")}
-            className="bg-cta-coral hover:bg-[#d94343] text-white px-5 py-2.5 rounded-lg text-sm font-bold shadow-md shadow-cta-coral/20 transition-all"
+              <path
+                d="M25 25 C 25 10, 50 10, 50 25 C 50 40, 75 40, 75 25 C 75 10, 50 10, 50 25 C 50 40, 25 40, 25 25"
+                fill="none"
+                stroke="url(#logoGradient)"
+                stroke-linecap="round"
+                stroke-width="8"
+              ></path>
+              <defs>
+                <linearGradient
+                  id="logoGradient"
+                  x1="0%"
+                  x2="100%"
+                  y1="0%"
+                  y2="0%"
+                >
+                  <stop offset="0%" style={{ stopColor: "#0032A0" }}></stop>
+                  <stop offset="100%" style={{ stopColor: "#00C2B2" }}></stop>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div className="flex flex-col leading-none">
+            <span className="text-xl font-extrabold tracking-tight text-white">
+              Flex<span className="text-primary">IT</span>
+            </span>
+            <span className="text-[10px] uppercase font-bold tracking-[0.2em] text-slate-500">
+              Solutions
+            </span>
+          </div>
+        </div>
+        <div className="hidden md:flex items-center gap-10">
+          <a
+            className="text-sm font-semibold text-white hover:text-primary transition-colors"
+            href="/soluciones"
           >
-            Hablemos de tu proyecto
+            Soluciones
+          </a>
+          <a
+            className="text-sm font-semibold text-white hover:text-primary transition-colors"
+            href="/servicios-gestionados"
+          >
+            Servicios gestionados
+          </a>
+          <a
+            className="text-sm font-semibold text-white hover:text-primary transition-colors"
+            href="/consultoria"
+          >
+            Consultoría
+          </a>
+          <a
+            className="text-sm font-semibold text-white hover:text-primary transition-colors"
+            href="/casos"
+          >
+            Casos de Éxito
+          </a>
+          <a
+            className="text-sm font-semibold text-white hover:text-primary transition-colors"
+            href="/nosotros"
+          >
+            Nosotros
+          </a>
+          <a
+            className="text-sm font-semibold text-white hover:text-primary transition-colors"
+            href="#"
+          >
+            Contacto
+          </a>
+          <button className="bg-cyan-gradient hover:opacity-90 text-white text-sm font-bold h-11 px-7 rounded-lg transition-all active:scale-95 shadow-lg shadow-primary/20">
+            Comenzar
           </button>
-        </nav>
-
-        {/* Mobile button */}
-        <button
-          className="md:hidden flex items-center"
-          onClick={() => setOpen(!open)}
-        >
-          <svg className="w-7 h-7" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round"
-              d={open ? "M6 18L18 6M6 6l12 12" : "M4 6h16M4 12h16M4 18h16"} />
-          </svg>
+        </div>
+        <button className="md:hidden text-slate-400">
+          <span className="material-symbols-outlined">menu</span>
         </button>
       </div>
-
-      {/* Mobile menu */}
-      {open && (
-        <div className="md:hidden bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
-          <nav className="flex flex-col px-6 py-4 gap-4">
-            {["servicios","soluciones","proceso","nosotros","blog"].map(item => (
-              <button
-                key={item}
-                onClick={() => go("/" + item)}
-                className="text-left text-sm font-semibold py-2"
-              >
-                {item.charAt(0).toUpperCase() + item.slice(1)}
-              </button>
-            ))}
-
-            <button
-              onClick={() => go("/contacto")}
-              className="mt-2 bg-cta-coral text-white py-3 rounded-lg font-bold"
-            >
-              Hablemos de tu proyecto
-            </button>
-          </nav>
-        </div>
-      )}
-    </header>
+    </nav>
   );
 }
