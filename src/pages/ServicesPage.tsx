@@ -1,7 +1,6 @@
-import { useNavigate } from "react-router-dom";
+
 
 export default function ServicesPage() {
-  const navigate = useNavigate();
 
   return (
     <div className="bg-background-dark text-white min-h-screen">

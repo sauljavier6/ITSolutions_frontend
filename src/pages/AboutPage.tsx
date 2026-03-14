@@ -1,7 +1,6 @@
-import { useNavigate } from "react-router-dom";
+
 
 export default function AboutPage() {
-  const navigate = useNavigate();
 
   return (
     <div className="bg-background-dark font-display text-white">

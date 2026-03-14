@@ -1,7 +1,5 @@
-import { useNavigate } from "react-router-dom";
 
 export default function CasosPage() {
-  const navigate = useNavigate();
 
   return (
     <div className="bg-background-dark font-display text-slate-100 transition-colors duration-300">

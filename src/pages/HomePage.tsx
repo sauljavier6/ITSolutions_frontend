@@ -1,7 +1,6 @@
-import { useNavigate } from "react-router-dom";
+
 
 export default function HomePage() {
-  const navigate = useNavigate();
 
   return (
     <div className="bg-background-dark text-slate-900 text-slate-100 antialiased">
